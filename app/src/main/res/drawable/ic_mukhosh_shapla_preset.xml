@@ -1,0 +1,105 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Clean White-Blue Soft Crest Background -->
+    <path
+        android:fillColor="#EFF6FF"
+        android:pathData="M18,0 L90,0 Q108,0 108,18 L108,90 Q108,108 90,108 L18,108 Q0,108 0,90 L0,18 Q0,0 18,0 Z" />
+
+    <!-- Subtle Circular Blue Border Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="3.2"
+        android:pathData="M54,8 A46,46 0 1,1 53.99,8 Z" />
+
+    <!-- Inner Soft Sky Circle -->
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M54,13 A41,41 0 1,1 53.99,13 Z" />
+
+    <!-- Shapla (Water Lily) Floating Pads -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M18,73 Q31,66 47,73 Q33,79 18,73 Z" />
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M90,73 Q77,66 61,73 Q75,79 90,73 Z" />
+
+    <!-- Outer Side Petals (Bottom Layer) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:pathData="M54,67 C42,67 24,59 19,49 C29,47 41,51 54,67 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:pathData="M54,67 C66,67 84,59 89,49 C79,47 67,51 54,67 Z" />
+
+    <!-- Mid-Outer Petals -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="1.7"
+        android:strokeLineJoin="round"
+        android:pathData="M54,67 C38,61 28,46 28,33 C39,36 47,48 54,67 Z" />
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="1.7"
+        android:strokeLineJoin="round"
+        android:pathData="M54,67 C70,61 80,46 80,33 C69,36 61,48 54,67 Z" />
+
+    <!-- Inner Petals -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M54,67 C41,56 37,38 41,23 C49,31 52,47 54,67 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M54,67 C67,56 71,38 67,23 C59,31 56,47 54,67 Z" />
+
+    <!-- Center Tall Shapla Crown Petal -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1D4ED8"
+        android:strokeWidth="2.0"
+        android:strokeLineJoin="round"
+        android:pathData="M54,68 C43,53 43,32 54,18 C65,32 65,53 54,68 Z" />
+
+    <!-- Golden Center Stamen Accent -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,63 C50.5,63 48.5,60 54,53 C59.5,60 57.5,63 54,63 Z" />
+
+    <!-- Stem -->
+    <path
+        android:strokeColor="#0F766E"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M54,68 L54,84" />
+
+    <!-- Crisp Blue Water Ripples -->
+    <path
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M24,80 Q39,75.5 54,80 Q69,84.5 84,80" />
+    <path
+        android:strokeColor="#0EA5E9"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M34,88 Q54,84.5 74,88" />
+</vector>
